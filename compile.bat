@@ -1,1 +1,1 @@
-echo "não ta pronto ainda"
+echo "não ta pronto ainda..."
